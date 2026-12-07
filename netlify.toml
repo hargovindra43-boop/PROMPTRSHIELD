@@ -1,0 +1,5 @@
+# This repository currently contains no application code, package manager
+# manifest or build step, so it is deployed as a plain static site.
+# When app code is added, set `command` and `publish` to match its framework.
+[build]
+  publish = "."
