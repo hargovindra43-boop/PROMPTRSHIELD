@@ -1,0 +1,78 @@
+I1207 12:50:01.311026      66 server.go:2994] Starting language server process with pid 54984
+I1207 12:50:01.311026      66 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1207 12:50:01.314029      66 server.go:3069] Language server version: 2.38.0
+I1207 12:50:01.314029      66 server.go:1404] Language server will attempt to listen on host localhost
+I1207 12:50:01.322025      66 server.go:1419] Language server listening on random port at 55023 for HTTPS (gRPC)
+I1207 12:50:01.323025      66 server.go:1427] Language server listening on random port at 55019 for HTTP
+I1207 12:50:01.325029      66 auth_provider.go:1806] [AuthProvider] SetWIFProvider called with wifProvider: ""
+I1207 12:50:01.332594      66 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:50:01.332594      66 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:50:01.332594      66 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:50:01.332594      66 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:50:01.332594      66 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:50:01.332594      66 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:50:01.333592      83 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:50:01.333592      83 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:50:01.333592      83 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:50:01.349594      95 store_client.go:615] summary store: starting background reconciliation (trigger=startup)
+I1207 12:50:01.353590      95 store_client.go:665] summary store: reconciliation complete, synced 2 records
+W1207 12:50:01.356590      66 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1207 12:50:01.356590      66 manager.go:172] Creating trajectory store manager with proto store and SQLite store
+I1207 12:50:01.357590     159 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 12:50:01.358591     159 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:01.358591     159 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 12:50:01.358591     159 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:01.358591     159 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 12:50:01.359593     159 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:01.359593     159 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 12:50:01.425595      66 server.go:2533] Serving UI bundle from embedded assets
+I1207 12:50:01.426595     196 server.go:5586] Auth succeeded, refreshing features and managers
+I1207 12:50:01.427600      66 server.go:5006] Wrote hub discovery file: D:\User profile\D68\.gemini\antigravity\daemon\hub_55019.json
+I1207 12:50:01.427600      66 server.go:4579] initialized server successfully in 116.5835ms
+I1207 12:50:03.158374      98 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x64e9c456562263a6
+I1207 12:50:04.494945      30 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xba86cc1e5cf038a3
+I1207 12:50:04.500979      89 http_helpers.go:109] UseAICodeMendel routing switch changed: false -> true
+I1207 12:50:04.500979     196 server.go:5609] State refresh took 3074ms
+I1207 12:50:04.501510     159 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1207 12:50:04.501510     196 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 12:50:04.502086     159 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.502086     196 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 12:50:04.502086     196 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 12:50:04.502086     196 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 12:50:04.502086     159 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 12:50:04.502086     159 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 12:50:04.502086     196 server.go:5654] Retroactive projects migration enabled: true
+I1207 12:50:04.502086     159 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.502648     159 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1207 12:50:04.502648     159 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.502648     159 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1207 12:50:04.502648     159 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 12:50:04.503211     196 projects_migration.go:567] Projects migration already started or completed, skipping
+I1207 12:50:04.503211     196 server.go:5719] Resuming 1 conversation(s) interrupted by server restart
+I1207 12:50:04.503211     299 reconcile_summaries.go:94] [Summaries] reconcile checked 2 conversations, restored 0, cached 2, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1207 12:50:04.505469     196 profiler.go:261] Continuous pprof profiling is disabled.
+I1207 12:50:04.505491     346 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 12:50:04.505491     294 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 12:50:04.505491     346 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.505491     346 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 12:50:04.506047     346 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.506047     346 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 12:50:04.506047     294 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 12:50:04.506047     294 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 12:50:04.506047     294 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 12:50:04.506657     346 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.506657     346 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 12:50:04.506657     346 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1207 12:50:04.506657     346 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.506657     346 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 12:50:04.507169     346 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 12:50:04.507211     346 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.507211     346 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1207 12:50:04.507211     346 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.507746     346 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1207 12:50:04.507898     346 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:50:04.507898     346 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 12:50:04.950561     723 auth_status_telemetry.go:58] [auth-status] rpc=has_auth_token has_token=true
+I1207 12:50:05.129880     725 auth_status_telemetry.go:81] [auth-status] rpc=get_auth_status valid=true
+I1207 12:50:10.772541     417 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x905ae070e523746b ResponseID: BV4Wa6nSF4623LUP-ciX6QI
+I1207 12:50:24.090832     417 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4baf2e3ed0fb4621 ResponseID: El4Wa6uIFefcg8UP_ZztmAM

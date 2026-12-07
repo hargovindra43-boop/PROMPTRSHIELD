@@ -1,0 +1,110 @@
+I1207 12:31:17.235998      82 server.go:2994] Starting language server process with pid 31448
+I1207 12:31:17.236995      82 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1207 12:31:17.239996      82 server.go:3069] Language server version: 2.38.0
+I1207 12:31:17.239996      82 server.go:1404] Language server will attempt to listen on host localhost
+I1207 12:31:17.248000      82 server.go:1419] Language server listening on random port at 51161 for HTTPS (gRPC)
+I1207 12:31:17.248000      82 server.go:1427] Language server listening on random port at 51158 for HTTP
+I1207 12:31:17.249995      82 auth_provider.go:1806] [AuthProvider] SetWIFProvider called with wifProvider: ""
+I1207 12:31:17.250996      82 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:31:17.250996      82 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:31:17.250996      82 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:31:17.250996      82 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:31:17.250996      82 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:31:17.250996      82 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:31:17.250996      99 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1207 12:31:17.250996      99 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1207 12:31:17.250996      99 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1207 12:31:17.268998     111 store_client.go:615] summary store: starting background reconciliation (trigger=startup)
+I1207 12:31:17.271997     111 store_client.go:665] summary store: reconciliation complete, synced 1 records
+W1207 12:31:17.273996      82 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1207 12:31:17.273996      82 manager.go:172] Creating trajectory store manager with proto store and SQLite store
+I1207 12:31:17.275998     180 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 12:31:17.276997     180 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:17.276997     180 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 12:31:17.276997     180 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:17.276997     180 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 12:31:17.276997     180 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:17.276997     180 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 12:31:17.338507      82 server.go:2533] Serving UI bundle from embedded assets
+I1207 12:31:17.338507     212 server.go:5586] Auth succeeded, refreshing features and managers
+I1207 12:31:17.339507      82 server.go:5006] Wrote hub discovery file: D:\User profile\D68\.gemini\antigravity\daemon\hub_51158.json
+I1207 12:31:17.339507      82 server.go:4579] initialized server successfully in 103.1826ms
+I1207 12:31:19.564843     114 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xc23d22324a61771c
+I1207 12:31:20.937266      96 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6c451463f3f9cf56
+I1207 12:31:20.943807     105 http_helpers.go:109] UseAICodeMendel routing switch changed: false -> true
+I1207 12:31:20.943807     212 server.go:5609] State refresh took 3604ms
+I1207 12:31:20.943807     180 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1207 12:31:20.943807     212 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 12:31:20.944346     180 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.944346     212 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 12:31:20.944346     180 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 12:31:20.944346     212 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 12:31:20.944346     180 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 12:31:20.944346     212 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 12:31:20.944346     212 server.go:5654] Retroactive projects migration enabled: true
+I1207 12:31:20.944912     180 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.944912     180 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1207 12:31:20.944912     180 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.944912     180 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1207 12:31:20.944912     180 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 12:31:20.944912     212 projects_migration.go:567] Projects migration already started or completed, skipping
+I1207 12:31:20.945428     212 server.go:5719] Resuming 1 conversation(s) interrupted by server restart
+I1207 12:31:20.945480     334 reconcile_summaries.go:94] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1207 12:31:20.946643     329 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 12:31:20.946643     212 profiler.go:261] Continuous pprof profiling is disabled.
+I1207 12:31:20.946643     377 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 12:31:20.947747     329 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 12:31:20.947771     377 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.947771     329 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 12:31:20.947771     377 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 12:31:20.947771     329 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 12:31:20.947771     377 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.947771     377 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 12:31:20.947771     377 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.948283     377 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 12:31:20.948319     377 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1207 12:31:20.948319     377 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.948319     377 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 12:31:20.948319     377 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 12:31:20.948886     377 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.948886     377 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1207 12:31:20.948886     377 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.948886     377 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1207 12:31:20.949445     377 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 12:31:20.949445     377 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 12:31:20.971898     289 auth_status_telemetry.go:58] [auth-status] rpc=has_auth_token has_token=true
+I1207 12:31:21.101420     759 auth_status_telemetry.go:81] [auth-status] rpc=get_auth_status valid=true
+I1207 12:31:26.490204     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x948d7faff8777e3b ResponseID: oVkWa6jJK4SRz7sP7JmD4AQ
+I1207 12:31:46.167924     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb65d84f91c96d740 ResponseID: t1kWa66RH9Cjg8UPnqOz0QM
+I1207 12:32:09.441922     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbfb640c59cb7dab0 ResponseID: wFkWa5v5OMqa4t4P26CO4Ac
+I1207 12:32:19.637353     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xdb94450bc1170eec ResponseID: 2FkWa_rzHO30g8UPi6WdCQ
+I1207 12:32:46.025486     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2cd0aa3d7241353e ResponseID: 8lkWa6OYNtmQz7sP0JWT4AI
+I1207 12:33:06.468881     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x496a44f7dad10d90 ResponseID: BloWa6T7NOqi694PzPKC2Ac
+I1207 12:33:50.384217     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7cfd9fdf4620e3c8 ResponseID: MFoWa5juNMP-4-EP_6rXYQ
+I1207 12:34:16.829533     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x59a4347f2efdfa54 ResponseID: SVoWa7vyDfi5694Pz46OiQc
+I1207 12:34:30.594827     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf54de5bb01e161eb ResponseID: VFoWa4aDApD7694PpZausAc
+I1207 12:35:11.121688     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1ad5ae68e49e9aa6 ResponseID: gVoWa8_qBLqk694Pgc6BoQ8
+I1207 12:35:54.937478     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x78ec5deb0fb913cd ResponseID: oVoWa679D5emg8UP55_ugAQ
+I1207 12:36:22.396894     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x85d7b1ca45df3077 ResponseID: yVoWa9OCI6iAv_gProWCiAc
+I1207 12:36:23.635134    2554 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe9c8923dff8854b5
+I1207 12:37:12.746509    2837 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xac2c28d6713e95e1
+I1207 12:37:17.717169     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbcdb1ef518bd5bb8 ResponseID: _1oWa4D-L5-G4t4PoYrXiQs
+I1207 12:37:56.019487     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb21c01f963188f33 ResponseID: KFsWa5mTJ9G4g8UPraGVkAY
+I1207 12:38:41.600210     392 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5ae5950e0d501c1c ResponseID: V1sWa6LIFN36jNAPv5__sA8
+I1207 12:39:14.784974    3310 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5c166be401bbec9e ResponseID: dVsWa6-XAvDkz7sPuPCLiAM
+I1207 12:39:26.372702    3310 machine_generate.go:596] Run: attempt 1 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 7.324498867s
+I1207 12:39:34.446628    3310 machine_generate.go:596] Run: attempt 2 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 59.667017464s
+I1207 12:40:34.861357    3310 machine_generate.go:596] Run: attempt 3 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 57.9614086s
+I1207 12:41:37.142407    4000 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf5fa0e0529347e3
+I1207 12:41:44.153812    3310 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x44e66d6e59738647 ResponseID: CVwWa_m7E-vr694P9YGguAc
+W1207 12:41:44.809051    3706 connector.go:131] MCP server chrome_devtools: exec: "npx": executable file not found in %PATH%
+I1207 12:41:47.567221    3310 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbfde494ba584c3ca ResponseID: EVwWa6bcBuKm0r4P88LG-AY
+I1207 12:41:48.037990    4033 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe9a5817c013b08f ResponseID: EVwWa-u5CpXDg8UPoKjf8QQ
+I1207 12:41:59.194233    4033 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x481efc561958d9e2 ResponseID: FVwWa7eQBJSf4t4PsbqJ0AI
+I1207 12:42:06.540924    4297 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xde73d7b4471d6f6b ResponseID: FVwWa5qiNdq4694Pnt6MoAk
+I1207 12:42:18.292365    4732 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x8aa0df685e8a57e1
+I1207 12:42:23.129643    4297 machine_generate.go:596] Run: attempt 1 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 9.411119601s
+I1207 12:42:38.773808    4297 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd9fae38269aa6cff ResponseID: QVwWa_urEMf94-EPt83FoQs
+I1207 12:42:45.658313    4297 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe1945ec5a40c1ae1 ResponseID: SVwWa8moFKa0g8UPtbKNyQM
+I1207 12:43:18.166029    4297 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd42ed1a2b6fc81bc ResponseID: WFwWa5eQN_38jNAPh4_PoAc
+I1207 12:43:21.103282    4297 http_helpers.go:817] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbcd81c1fc9581fc5 ResponseID: blwWa7L6LOH4g8UPionn8AY

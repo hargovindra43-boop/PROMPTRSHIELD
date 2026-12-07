@@ -1,0 +1,174 @@
+I1207 11:26:21.740798      67 server.go:2994] Starting language server process with pid 64692
+I1207 11:26:21.741333      67 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1207 11:26:21.750970      67 server.go:3069] Language server version: 2.38.0
+I1207 11:26:21.750970      67 server.go:1404] Language server will attempt to listen on host localhost
+I1207 11:26:21.758722      67 server.go:1419] Language server listening on random port at 53859 for HTTPS (gRPC)
+I1207 11:26:21.758767      67 server.go:1427] Language server listening on random port at 53851 for HTTP
+W1207 11:26:21.760963      44 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1207 11:26:21.760963      46 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1207 11:26:21.761508      98 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:26:21.761508      98 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:26:21.762070      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1207 11:26:21.774398      90 store_client.go:615] summary store: starting background reconciliation (trigger=empty_on_open)
+I1207 11:26:21.774398      90 store_client.gI1207 11:26:21.787733     133 store_client.go:615] summary store: starting background reconciliation (trigger=corrupt_on_open)
+I1207 11:26:21.787733     133 store_client.go:644] summary store: reconcI1207 11:26:21.789911      67 remote_cW1207 11:26:21.799604     165 cache.go:269] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:26:21.799604     165 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+I1207 11:26:21.800717      94 migrate.go:49] Migration marker D:\User profile\D68\.gemini\config\.migrated does not exist. Attempting migration from AppDataDir D:\User profile\D68\.gemini\antigravity.
+W1207 11:26:21.800780      30 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1207 11:26:21.800780      30 manager.go:172] Creating trajectory store manager with proto store and SQLite store
+I1207 11:26:21.800780      94 migrate.go:157] Migration complete, marked with D:\User profile\D68\.gemini\config\.migrated
+I1207 11:26:21.874764     189 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 11:26:21.874764     189 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:21.874764     189 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 11:26:21.875362     189 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_STARTED, skipping
+I1207 11:26:21.875362     189 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 11:26:21.875362     189 manager.go:113] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] starting
+I1207 11:26:21.885053     189 manager.go:133] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] completed successfully in 8.9634ms
+I1207 11:26:21.895919     189 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 11:26:21.895919     189 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1207 11:26:21.895919     189 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 11:26:21.895919     189 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 11:26:21.906010     189 manager.go:113] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] starting
+I1207 11:26:21.937835      30 server.go:2533] Serving UI bundle from embedded assets
+I1207 11:26:21.938561     292 server.go:5586] Auth succeeded, refreshing features and managers
+W1207 11:26:21.938561      73 rpcs_plugin_auth.go:110] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+W1207 11:26:21.938561      75 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:26:21.938561      75 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:26:21.938561     292 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1207 11:26:21.939167     292 server.go:5609] State refresh took 0ms
+I1207 11:26:21.939210     292 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:21.939210      30 server.go:5006] Wrote hub discovery file: D:\User profile\D68\.gemini\antigravity\daemon\hub_53849.json
+I1207 11:26:21.939210      30 server.go:4579] initialized server successfully in 199.1097ms
+I1207 11:26:21.942707     292 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:21.942734     292 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:21.942734     292 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:21.942734     292 server.go:5654] Retroactive projects migration enabled: false
+I1207 11:26:21.942734     292 projects_migration.go:567] Projects migration already started or completed, skipping
+I1207 11:26:21.943308     292 profiler.go:261] Continuous pprof profiling is disabled.
+I1207 11:26:21.943308     233 reconcile_summaries.go:94] [Summaries] reconcile checked 0 conversations, restored 0, cached 0, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1207 11:26:21.984315     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:21.984315     189 manager.go:133] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] completed successfully in 325.7µs
+I1207 11:26:21.985315     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:21.985315     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:21.985315     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:21.985315     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:21.985315     189 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1207 11:26:21.985315     189 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1207 11:26:21.985315     189 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 11:26:21.985315     239 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 11:26:21.987316     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:21.987316     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:21.987316     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:21.987316     239 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:21.987316     239 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 11:26:21.987316     239 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:21.987316     239 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 11:26:21.987316     239 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:21.987316     239 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 11:26:21.987316     239 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1207 11:26:21.988313     239 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 11:26:21.988313     239 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 11:26:21.988313     239 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:21.988313     239 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1207 11:26:21.988313     239 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1207 11:26:21.988313     239 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+W1207 11:26:24.126061     199 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:26:24.126778     199 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:26:24.126778     197 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1207 11:26:24.156062     207 auth_status_telemetry.go:58] [auth-status] rpc=has_auth_token has_token=false
+I1207 11:26:28.520626     471 login_telemetry.go:118] [auth-login] attempt=1 step=started
+I1207 11:26:28.521196     249 login_telemetry.go:118] [auth-login] attempt=1 step=listener_bound listener_mode=dual_stack session_mode=loopback
+I1207 11:26:28.521769     249 login_telemetry.go:118] [auth-login] attempt=1 step=browser_open_requested browser_open_result=started browser_open_via=ide_host_stdout
+I1207 11:26:41.114425     496 login_telemetry.go:118] [auth-login] attempt=1 step=callback_received ms_to_callback=12593
+I1207 11:26:41.336149     471 login_telemetry.go:118] [auth-login] attempt=1 step=code_exchanged ms_code_exchanged=12815
+I1207 11:26:4W1207 11:27:21.761336     550 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:27:21.761336     550 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:27:21.761336      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:27:21.761336     520 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1207 11:28:21.761099     592 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:28:21.761099     592 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:28:21.761099      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:29:21.761872     666 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:29:21.762070     666 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:29:21.762070      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:30:21.761358     729 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:30:21.761358     729 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:30:21.761358      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1207 11:31:21.761351     818 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1207 11:31:21.761351     808 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:31:21.761351     808 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:31:21.761351      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:31:21.761351     819 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1207 11:31:24.116869     825 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:31:24.116869     825 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:31:24.117432     823 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:32:21.761654     931 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:32:21.761654     931 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:32:21.761654      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1207 11:33:21.761232     991 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1207 11:33:21.761232     991 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1207 11:33:21.761232      82 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+.515538     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.515538     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.517539     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.517539     471 projects_migration.go:597] No conversations found, marking projects migration as complete
+I1207 11:26:47.519538     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.520536     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.520536     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.520536     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.521569     471 profiler.go:261] Continuous pprof profiling is disabled.
+I1207 11:26:47.521569     683 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1207 11:26:47.522539     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.522539     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.522539     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.522539     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.523540     683 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:47.523540     683 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1207 11:26:47.523540     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.523540     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.523540     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.523540     683 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:47.523540     683 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1207 11:26:47.524537     683 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:47.524537     683 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1207 11:26:47.524537     683 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1207 11:26:47.524537     683 manager.go:113] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] starting
+I1207 11:26:47.525539     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.526539     683 manager.go:133] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] completed successfully in 270.6µs
+I1207 11:26:47.543212     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.543732     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.543732     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.543826     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.543826     683 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1207 11:26:47.543826     683 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1207 11:26:47.559613     683 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1207 11:26:47.559613     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.559613     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.559613     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.559613     683 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1207 11:26:47.560133     683 manager.go:113] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] starting
+I1207 11:26:47.560993     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.561610     683 manager.go:133] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] completed successfully in 288.3µs
+I1207 11:26:47.572517     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.572517     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.572517     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.573131     683 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1207 11:26:47.573131     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.590015     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.590015     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.590015     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.590015     683 manager.go:113] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] starting
+I1207 11:26:47.591179     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.601253     683 manager.go:133] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] completed successfully in 10.0827ms
+I1207 11:26:47.603525     683 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1207 11:26:47.614376     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.615375     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.615375     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:26:47.615375     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:26:47.620376     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:26:47.620376     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:26:47.620376     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1207 11:27:40.517086     230 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1207 11:27:40.527351     230 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1207 11:27:40.527351     230 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1207 11:27:40.527351     230 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
